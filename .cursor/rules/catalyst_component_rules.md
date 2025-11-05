@@ -191,6 +191,9 @@ Regras importantes:
 - Use ComponentRef se aplicável porque ElementRef está deprecated.
 - Limite-se somente ao escopo do componente solicitado.
 - Importar o respectivo arquivo CSS localizado em /app/tokens.
+- Ao lidar com tokens typography, não inclua a utility class "font-" e use o prefixo "font:" antes do nome do token dentro dos colchetes, resultando em algo como "[font:--buttonSlotsLabelTypography]". Os tokens que incluem "FontWeight" no nome não precisam disso.
+- Não crie stories.
+- Lembre-se que slots são funções. Então é necessário chamar a função. Só fazer, por exemplo, slots.base não é suficiente. É necessário fazer slots.base() ao invés disso.
 
 ---
 
