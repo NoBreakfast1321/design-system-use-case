@@ -1,0 +1,5 @@
+.catalyst-app {
+  --labelSlotsBaseFontWeight: var(--fontWeightMedium);
+  --labelSlotsBaseColor: var(--palettesSlateBlue600);
+  --labelSlotsBaseTypography: var(--fontSizeTextSm);
+}

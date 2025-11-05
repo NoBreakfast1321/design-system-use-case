@@ -1,0 +1,20 @@
+{
+  "label": {
+    "slots": {
+      "base": {
+        "typography": {
+          "value": "{font-size.text-sm}",
+          "type": "typography"
+        },
+        "font-weight": {
+          "value": "{font-weight.medium}",
+          "type": "fontWeights"
+        },
+        "color": {
+          "value": "{palettes.slate-blue.600}",
+          "type": "color"
+        }
+      }
+    }
+  }
+}

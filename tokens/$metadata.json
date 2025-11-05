@@ -5,6 +5,7 @@
     "tailwind-utilities",
     "catalyst",
     "button",
-    "badge"
+    "badge",
+    "label"
   ]
 }
