@@ -43,3 +43,7 @@ node_modules
 
 # Next.js
 /.next
+
+# Storybook
+*storybook.log
+storybook-static
