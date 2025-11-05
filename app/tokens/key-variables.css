@@ -1,0 +1,17 @@
+.catalyst-app {
+  --keyColorsBrandColor: #2aa298;
+  --keyColorsAquaLime: #5cffad;
+  --keyColorsSlateBlue: #374a67;
+  --keyColorsPaleSilver: #eff3f3;
+  --keyDimensionDppx1: 1;
+  --keyDimensionDppx2: 2;
+  --keyDimensionDppx3: 3;
+  --keyDimensionDppx25: 2.5;
+  --keyDimensionDppx24: 2.4;
+  --semanticColorsSuccess: #339970;
+  --semanticColorsWarning: #e07315;
+  --semanticColorsError: #d24b4e;
+  --semanticColorsInfo: #3c64b9;
+  --semanticColorsNeutral: #000000;
+  --keyDimensionDpr: var(--keyDimensionDppx1);
+}

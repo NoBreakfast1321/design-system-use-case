@@ -8,7 +8,8 @@
     "lint": "eslint",
     "lint:fix": "eslint --fix",
     "storybook": "storybook dev -p 6006",
-    "build-storybook": "storybook build"
+    "build-storybook": "storybook build",
+    "generate:tokens": "node ./token-generator/toCSS.js && node ./token-generator/toJS.js"
   },
   "dependencies": {
     "@tokens-studio/sd-transforms": "^2.0.1",

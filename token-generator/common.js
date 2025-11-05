@@ -1,31 +1,24 @@
-const StyleDictionary = require("style-dictionary");
+import StyleDictionary from "style-dictionary";
 
-const BASE_PATH = "app/frontend/Catalyst/tokens";
+export const BASE_PATH = "tokens";
 
-const BASE_CONFIG = {
-  buildPath: `${BASE_PATH}/output/`,
+export const BASE_CONFIG = {
+  buildPath: "app/tokens",
   transformGroup: "tokens-studio",
 };
 
-const BASE_SOURCE = [
+export const BASE_SOURCE = [
   `${BASE_PATH}/key-variables.json`,
   `${BASE_PATH}/tailwind-config.json`,
   `${BASE_PATH}/tailwind-utilities.json`,
   `${BASE_PATH}/catalyst.json`,
 ];
 
-const buildPlatforms = (configs) => {
-  configs.forEach((config) => {
-    const sd = StyleDictionary.extend(config);
+export const buildPlatforms = async (configs) => {
+  for (const config of configs) {
+    const sd = new StyleDictionary(config);
 
-    sd.cleanAllPlatforms();
-    sd.buildAllPlatforms();
-  });
-};
-
-module.exports = {
-  BASE_CONFIG,
-  BASE_PATH,
-  BASE_SOURCE,
-  buildPlatforms,
+    await sd.cleanAllPlatforms();
+    await sd.buildAllPlatforms();
+  }
 };

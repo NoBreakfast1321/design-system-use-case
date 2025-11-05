@@ -1,0 +1,44 @@
+.catalyst-app {
+  --opacityOpacityNone: var(--opacityOpacity0);
+  --opacityOpacityLow: var(--opacityOpacity8);
+  --opacityOpacityMedium: var(--opacityOpacity12);
+  --opacityOpacityHigh: var(--opacityOpacity16);
+  --opacityOpacityDisabled: var(--opacityOpacity24);
+  --borderWidthBorder3: var(--spacing1) /4*3; /** 3px - This doesnt exist as an option in tailwind so its a custom value */
+  --primaryDefault: var(--palettesBrandColor400);
+  --primaryTintLow: var(--palettesBrandColor450);
+  --primaryTintMedium: var(--palettesBrandColor500);
+  --primaryTintHigh: var(--palettesBrandColor550);
+  --primaryOutline: var(--palettesBrandColor250);
+  --primaryDisabled: var(--palettesNeutral200);
+  --onPrimaryDefault: var(--palettesBrandColor0);
+  --onPrimaryTintLow: var(--palettesBrandColor25);
+  --onPrimaryTintMedium: var(--palettesBrandColor50);
+  --onPrimaryTintHigh: var(--palettesBrandColor75);
+  --onPrimaryDisabled: var(--palettesNeutral400);
+  --primaryContainerDefault: var(--palettesBrandColor75);
+  --primaryContainerTintLow: var(--palettesBrandColor100);
+  --primaryContainerTintMedium: var(--palettesBrandColor125);
+  --primaryContainerDisabled: var(--palettesNeutral50);
+  --onPrimaryContainerDefault: var(--palettesBrandColor600);
+  --onPrimaryContainerTintLow: var(--palettesBrandColor650);
+  --onPrimaryContainerTintMedium: var(--palettesBrandColor700);
+  --onPrimaryContainerDisabled: var(--palettesNeutral200);
+  --surfaceDefault: var(--palettesNeutral50);
+  --surfaceTintLow: var(--palettesNeutral75);
+  --surfaceTintMedium: var(--palettesNeutral100);
+  --surfaceTintHigh: var(--palettesNeutral125);
+  --surfaceOutline: var(--palettesNeutral500);
+  --surfaceDisabled: var(--palettesNeutral50);
+  --onSurfaceDefault: var(--palettesNeutral675);
+  --onSurfaceTintLow: var(--palettesNeutral700);
+  --onSurfaceTintMedium: var(--palettesNeutral725);
+  --onSurfaceHighlightLow: var(--palettesNeutral550);
+  --onSurfaceHighlightMedium: var(--palettesNeutral450);
+  --onSurfaceDisabled: var(--palettesNeutral200);
+  --surfaceContainerDefault: var(--palettesNeutral0);
+  --surfaceContainerTintLow: var(--palettesNeutral50);
+  --surfaceContainerTintMedium: var(--palettesNeutral75);
+  --surfaceContainerTintHigh: var(--palettesNeutral100);
+  --surfaceContainerOutline: var(--palettesNeutral500);
+}

@@ -1,16 +1,17 @@
-const { registerTransforms } = require("@tokens-studio/sd-transforms");
-const StyleDictionary = require("style-dictionary");
-const {
+import StyleDictionary from "style-dictionary";
+import { register } from "@tokens-studio/sd-transforms";
+import {
   BASE_CONFIG,
   BASE_PATH,
   BASE_SOURCE,
   buildPlatforms,
-} = require("./common");
-const metadata = require("../app/frontend/Catalyst/tokens/$metadata.json");
+} from "./common.js";
+import metadata from "../tokens/$metadata.json" with { type: "json" };
 
 const filenames = metadata.tokenSetOrder;
 
-registerTransforms(StyleDictionary);
+// Register the tokens studio transforms
+register(StyleDictionary);
 
 const configs = filenames.map((filename) => {
   return {
@@ -38,4 +39,4 @@ const configs = filenames.map((filename) => {
   };
 });
 
-buildPlatforms(configs);
+await buildPlatforms(configs);

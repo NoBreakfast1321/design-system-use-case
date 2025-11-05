@@ -1,0 +1,468 @@
+:root, :host {
+  --palettesBrandColor0: #ffffff; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1:1 against background #ffffff */
+  --palettesBrandColor25: #f3faf9; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.06:1 against background #ffffff */
+  --palettesBrandColor50: #e2f4f1; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.13:1 against background #ffffff */
+  --palettesBrandColor75: #d5efec; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.21:1 against background #ffffff */
+  --palettesBrandColor100: #c3e9e4; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.3:1 against background #ffffff */
+  --palettesBrandColor125: #b4e4dd; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.38:1 against background #ffffff */
+  --palettesBrandColor150: #a7dfd8; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.48:1 against background #ffffff */
+  --palettesBrandColor175: #97d9d1; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.59:1 against background #ffffff */
+  --palettesBrandColor200: #8ad3cb; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.71:1 against background #ffffff */
+  --palettesBrandColor225: #7bcdc4; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.84:1 against background #ffffff */
+  --palettesBrandColor250: #70c8be; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.96:1 against background #ffffff */
+  --palettesBrandColor275: #62c1b8; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.12:1 against background #ffffff */
+  --palettesBrandColor300: #56bbb1; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.3:1 against background #ffffff */
+  --palettesBrandColor325: #48b4aa; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.49:1 against background #ffffff */
+  --palettesBrandColor350: #3eaea4; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.68:1 against background #ffffff */
+  --palettesBrandColor375: #33a79d; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.92:1 against background #ffffff */
+  --palettesBrandColor400: #29a197; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 3.15:1 against background #ffffff */
+  --palettesBrandColor425: #1e9a90; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 3.45:1 against background #ffffff */
+  --palettesBrandColor450: #15938a; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 3.74:1 against background #ffffff */
+  --palettesBrandColor475: #0a8c83; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 4.12:1 against background #ffffff */
+  --palettesBrandColor500: #00857c; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 4.48:1 against background #ffffff */
+  --palettesBrandColor525: #007f77; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 4.88:1 against background #ffffff */
+  --palettesBrandColor550: #00776f; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 5.41:1 against background #ffffff */
+  --palettesBrandColor575: #007069; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 5.92:1 against background #ffffff */
+  --palettesBrandColor600: #006a62; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 6.48:1 against background #ffffff */
+  --palettesBrandColor625: #00635c; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 7.11:1 against background #ffffff */
+  --palettesBrandColor650: #005c56; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 7.81:1 against background #ffffff */
+  --palettesBrandColor675: #00564f; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 8.59:1 against background #ffffff */
+  --palettesBrandColor700: #00504a; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 9.29:1 against background #ffffff */
+  --palettesBrandColor725: #004944; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 10.21:1 against background #ffffff */
+  --palettesBrandColor750: #00433e; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 11.2:1 against background #ffffff */
+  --palettesBrandColor775: #003d39; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 12.08:1 against background #ffffff */
+  --palettesBrandColor800: #003632; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 13.2:1 against background #ffffff */
+  --palettesBrandColor825: #00312d; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 14.16:1 against background #ffffff */
+  --palettesBrandColor850: #002b28; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 15.13:1 against background #ffffff */
+  --palettesBrandColor875: #002623; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 16.1:1 against background #ffffff */
+  --palettesBrandColor900: #001f1c; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 17.22:1 against background #ffffff */
+  --palettesBrandColor925: #001b19; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 17.93:1 against background #ffffff */
+  --palettesBrandColor950: #001412; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 18.88:1 against background #ffffff */
+  --palettesBrandColor975: #000b0a; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 19.91:1 against background #ffffff */
+  --palettesBrandColor1000: #000000; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 20:1 against background #ffffff */
+  --palettesAquaLime0: #ffffff; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1:1 against background #ffffff */
+  --palettesAquaLime25: #e2fff2; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.06:1 against background #ffffff */
+  --palettesAquaLime50: #b6ffdf; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.13:1 against background #ffffff */
+  --palettesAquaLime75: #8effcb; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.21:1 against background #ffffff */
+  --palettesAquaLime100: #59fdab; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.3:1 against background #ffffff */
+  --palettesAquaLime125: #52f6a5; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.38:1 against background #ffffff */
+  --palettesAquaLime150: #4cef9f; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.48:1 against background #ffffff */
+  --palettesAquaLime175: #45e799; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.59:1 against background #ffffff */
+  --palettesAquaLime200: #40df93; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.71:1 against background #ffffff */
+  --palettesAquaLime225: #3bd88d; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.84:1 against background #ffffff */
+  --palettesAquaLime250: #37d188; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.96:1 against background #ffffff */
+  --palettesAquaLime275: #32ca83; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.12:1 against background #ffffff */
+  --palettesAquaLime300: #2ec27d; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.3:1 against background #ffffff */
+  --palettesAquaLime325: #2aba78; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.49:1 against background #ffffff */
+  --palettesAquaLime350: #27b373; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.68:1 against background #ffffff */
+  --palettesAquaLime375: #23ac6e; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.92:1 against background #ffffff */
+  --palettesAquaLime400: #20a569; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 3.15:1 against background #ffffff */
+  --palettesAquaLime425: #1d9d64; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 3.45:1 against background #ffffff */
+  --palettesAquaLime450: #1a965f; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 3.74:1 against background #ffffff */
+  --palettesAquaLime475: #178e59; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 4.12:1 against background #ffffff */
+  --palettesAquaLime500: #158855; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 4.48:1 against background #ffffff */
+  --palettesAquaLime525: #138151; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 4.88:1 against background #ffffff */
+  --palettesAquaLime550: #10794b; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 5.41:1 against background #ffffff */
+  --palettesAquaLime575: #0e7247; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 5.92:1 against background #ffffff */
+  --palettesAquaLime600: #0c6c42; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 6.48:1 against background #ffffff */
+  --palettesAquaLime625: #0b653e; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 7.11:1 against background #ffffff */
+  --palettesAquaLime650: #095e39; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 7.81:1 against background #ffffff */
+  --palettesAquaLime675: #075735; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 8.59:1 against background #ffffff */
+  --palettesAquaLime700: #065231; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 9.29:1 against background #ffffff */
+  --palettesAquaLime725: #054b2d; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 10.21:1 against background #ffffff */
+  --palettesAquaLime750: #044428; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 11.2:1 against background #ffffff */
+  --palettesAquaLime775: #043e24; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 12.08:1 against background #ffffff */
+  --palettesAquaLime800: #033820; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 13.2:1 against background #ffffff */
+  --palettesAquaLime825: #03321c; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 14.16:1 against background #ffffff */
+  --palettesAquaLime850: #022c18; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 15.13:1 against background #ffffff */
+  --palettesAquaLime875: #022715; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 16.1:1 against background #ffffff */
+  --palettesAquaLime900: #012011; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 17.22:1 against background #ffffff */
+  --palettesAquaLime925: #011b0d; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 17.93:1 against background #ffffff */
+  --palettesAquaLime950: #011509; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 18.88:1 against background #ffffff */
+  --palettesAquaLime975: #000c05; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 19.91:1 against background #ffffff */
+  --palettesAquaLime1000: #000000; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 20:1 against background #ffffff */
+  --palettesSlateBlue0: #ffffff; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1:1 against background #ffffff */
+  --palettesSlateBlue25: #f6f7f9; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.06:1 against background #ffffff */
+  --palettesSlateBlue50: #eef0f3; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.13:1 against background #ffffff */
+  --palettesSlateBlue75: #e7eaef; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.21:1 against background #ffffff */
+  --palettesSlateBlue100: #dde1e8; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.3:1 against background #ffffff */
+  --palettesSlateBlue125: #d7dce4; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.38:1 against background #ffffff */
+  --palettesSlateBlue150: #ced4de; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.48:1 against background #ffffff */
+  --palettesSlateBlue175: #c6cdd8; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.59:1 against background #ffffff */
+  --palettesSlateBlue200: #bec6d3; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.71:1 against background #ffffff */
+  --palettesSlateBlue225: #b6bfcd; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.84:1 against background #ffffff */
+  --palettesSlateBlue250: #b0bac9; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.96:1 against background #ffffff */
+  --palettesSlateBlue275: #a8b3c3; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.12:1 against background #ffffff */
+  --palettesSlateBlue300: #a0acbe; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.3:1 against background #ffffff */
+  --palettesSlateBlue325: #99a5b9; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.49:1 against background #ffffff */
+  --palettesSlateBlue350: #929fb4; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.68:1 against background #ffffff */
+  --palettesSlateBlue375: #8a98ae; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.92:1 against background #ffffff */
+  --palettesSlateBlue400: #8392a9; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 3.15:1 against background #ffffff */
+  --palettesSlateBlue425: #7b8ba3; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 3.45:1 against background #ffffff */
+  --palettesSlateBlue450: #75859e; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 3.74:1 against background #ffffff */
+  --palettesSlateBlue475: #6d7e98; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 4.12:1 against background #ffffff */
+  --palettesSlateBlue500: #677893; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 4.48:1 against background #ffffff */
+  --palettesSlateBlue525: #60728e; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 4.88:1 against background #ffffff */
+  --palettesSlateBlue550: #596b87; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 5.41:1 against background #ffffff */
+  --palettesSlateBlue575: #526582; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 5.92:1 against background #ffffff */
+  --palettesSlateBlue600: #4c5f7c; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 6.48:1 against background #ffffff */
+  --palettesSlateBlue625: #465976; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 7.11:1 against background #ffffff */
+  --palettesSlateBlue650: #405370; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 7.81:1 against background #ffffff */
+  --palettesSlateBlue675: #394d6a; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 8.59:1 against background #ffffff */
+  --palettesSlateBlue700: #354764; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 9.29:1 against background #ffffff */
+  --palettesSlateBlue725: #2f415e; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 10.21:1 against background #ffffff */
+  --palettesSlateBlue750: #2a3b57; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 11.2:1 against background #ffffff */
+  --palettesSlateBlue775: #253651; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 12.08:1 against background #ffffff */
+  --palettesSlateBlue800: #203049; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 13.2:1 against background #ffffff */
+  --palettesSlateBlue825: #1c2b43; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 14.16:1 against background #ffffff */
+  --palettesSlateBlue850: #18263d; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 15.13:1 against background #ffffff */
+  --palettesSlateBlue875: #142136; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 16.1:1 against background #ffffff */
+  --palettesSlateBlue900: #0f1b2e; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 17.22:1 against background #ffffff */
+  --palettesSlateBlue925: #0c1728; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 17.93:1 against background #ffffff */
+  --palettesSlateBlue950: #081120; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 18.88:1 against background #ffffff */
+  --palettesSlateBlue975: #040914; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 19.91:1 against background #ffffff */
+  --palettesSlateBlue1000: #000000; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 20:1 against background #ffffff */
+  --palettesBloodOrange0: #ffffff; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1:1 against background #ffffff */
+  --palettesBloodOrange25: #fff5ef; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.06:1 against background #ffffff */
+  --palettesBloodOrange50: #ffeee3; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.13:1 against background #ffffff */
+  --palettesBloodOrange75: #ffe4d3; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.21:1 against background #ffffff */
+  --palettesBloodOrange100: #ffdbc4; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.3:1 against background #ffffff */
+  --palettesBloodOrange125: #ffd2b6; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.38:1 against background #ffffff */
+  --palettesBloodOrange150: #ffc8a7; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.48:1 against background #ffffff */
+  --palettesBloodOrange175: #ffbf99; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.59:1 against background #ffffff */
+  --palettesBloodOrange200: #ffb58a; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.71:1 against background #ffffff */
+  --palettesBloodOrange225: #ffab7c; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.84:1 against background #ffffff */
+  --palettesBloodOrange250: #ffa36f; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.96:1 against background #ffffff */
+  --palettesBloodOrange275: #ff975e; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.12:1 against background #ffffff */
+  --palettesBloodOrange300: #ff8c4e; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.3:1 against background #ffffff */
+  --palettesBloodOrange325: #ff803c; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.49:1 against background #ffffff */
+  --palettesBloodOrange350: #ff752a; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.68:1 against background #ffffff */
+  --palettesBloodOrange375: #ff6609; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.92:1 against background #ffffff */
+  --palettesBloodOrange400: #f95f00; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 3.15:1 against background #ffffff */
+  --palettesBloodOrange425: #ef5800; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 3.45:1 against background #ffffff */
+  --palettesBloodOrange450: #e75200; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 3.74:1 against background #ffffff */
+  --palettesBloodOrange475: #dc4c00; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 4.12:1 against background #ffffff */
+  --palettesBloodOrange500: #d34600; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 4.48:1 against background #ffffff */
+  --palettesBloodOrange525: #ca4200; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 4.88:1 against background #ffffff */
+  --palettesBloodOrange550: #bf3c00; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 5.41:1 against background #ffffff */
+  --palettesBloodOrange575: #b53800; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 5.92:1 against background #ffffff */
+  --palettesBloodOrange600: #ac3300; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 6.48:1 against background #ffffff */
+  --palettesBloodOrange625: #a22f00; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 7.11:1 against background #ffffff */
+  --palettesBloodOrange650: #982b00; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 7.81:1 against background #ffffff */
+  --palettesBloodOrange675: #8e2700; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 8.59:1 against background #ffffff */
+  --palettesBloodOrange700: #852400; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 9.29:1 against background #ffffff */
+  --palettesBloodOrange725: #7b2000; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 10.21:1 against background #ffffff */
+  --palettesBloodOrange750: #711c00; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 11.2:1 against background #ffffff */
+  --palettesBloodOrange775: #681900; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 12.08:1 against background #ffffff */
+  --palettesBloodOrange800: #5e1500; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 13.2:1 against background #ffffff */
+  --palettesBloodOrange825: #561200; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 14.16:1 against background #ffffff */
+  --palettesBloodOrange850: #4d0f00; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 15.13:1 against background #ffffff */
+  --palettesBloodOrange875: #440d00; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 16.1:1 against background #ffffff */
+  --palettesBloodOrange900: #3a0900; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 17.22:1 against background #ffffff */
+  --palettesBloodOrange925: #330700; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 17.93:1 against background #ffffff */
+  --palettesBloodOrange950: #280500; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 18.88:1 against background #ffffff */
+  --palettesBloodOrange975: #1a0200; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 19.91:1 against background #ffffff */
+  --palettesBloodOrange1000: #000000; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 20:1 against background #ffffff */
+  --palettesPaleSilver0: #ffffff; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1:1 against background #ffffff */
+  --palettesPaleSilver25: #f4f8f8; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.06:1 against background #ffffff */
+  --palettesPaleSilver50: #eef2f2; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.13:1 against background #ffffff */
+  --palettesPaleSilver75: #e5e9e9; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.21:1 against background #ffffff */
+  --palettesPaleSilver100: #dee2e2; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.3:1 against background #ffffff */
+  --palettesPaleSilver125: #d8dcdc; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.38:1 against background #ffffff */
+  --palettesPaleSilver150: #d0d4d4; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.48:1 against background #ffffff */
+  --palettesPaleSilver175: #cacdcd; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.59:1 against background #ffffff */
+  --palettesPaleSilver200: #c3c7c7; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.71:1 against background #ffffff */
+  --palettesPaleSilver225: #bcbfbf; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.84:1 against background #ffffff */
+  --palettesPaleSilver250: #b6baba; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.96:1 against background #ffffff */
+  --palettesPaleSilver275: #afb3b3; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.12:1 against background #ffffff */
+  --palettesPaleSilver300: #a8abab; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.3:1 against background #ffffff */
+  --palettesPaleSilver325: #a1a5a5; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.49:1 against background #ffffff */
+  --palettesPaleSilver350: #9b9e9e; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.68:1 against background #ffffff */
+  --palettesPaleSilver375: #959797; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.92:1 against background #ffffff */
+  --palettesPaleSilver400: #8f9191; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 3.15:1 against background #ffffff */
+  --palettesPaleSilver425: #888a8a; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 3.45:1 against background #ffffff */
+  --palettesPaleSilver450: #828484; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 3.74:1 against background #ffffff */
+  --palettesPaleSilver475: #7b7d7d; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 4.12:1 against background #ffffff */
+  --palettesPaleSilver500: #757777; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 4.48:1 against background #ffffff */
+  --palettesPaleSilver525: #6f7171; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 4.88:1 against background #ffffff */
+  --palettesPaleSilver550: #686a6a; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 5.41:1 against background #ffffff */
+  --palettesPaleSilver575: #626464; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 5.92:1 against background #ffffff */
+  --palettesPaleSilver600: #5d5e5e; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 6.48:1 against background #ffffff */
+  --palettesPaleSilver625: #575858; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 7.11:1 against background #ffffff */
+  --palettesPaleSilver650: #515252; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 7.81:1 against background #ffffff */
+  --palettesPaleSilver675: #4b4c4c; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 8.59:1 against background #ffffff */
+  --palettesPaleSilver700: #464747; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 9.29:1 against background #ffffff */
+  --palettesPaleSilver725: #404141; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 10.21:1 against background #ffffff */
+  --palettesPaleSilver750: #3a3b3b; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 11.2:1 against background #ffffff */
+  --palettesPaleSilver775: #353636; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 12.08:1 against background #ffffff */
+  --palettesPaleSilver800: #2f3030; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 13.2:1 against background #ffffff */
+  --palettesPaleSilver825: #2a2b2b; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 14.16:1 against background #ffffff */
+  --palettesPaleSilver850: #262626; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 15.13:1 against background #ffffff */
+  --palettesPaleSilver875: #212121; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 16.1:1 against background #ffffff */
+  --palettesPaleSilver900: #1b1b1b; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 17.22:1 against background #ffffff */
+  --palettesPaleSilver925: #171717; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 17.93:1 against background #ffffff */
+  --palettesPaleSilver950: #111111; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 18.88:1 against background #ffffff */
+  --palettesPaleSilver975: #090909; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 19.91:1 against background #ffffff */
+  --palettesPaleSilver1000: #000000; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 20:1 against background #ffffff */
+  --palettesSuccess0: #ffffff; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1:1 against background #ffffff */
+  --palettesSuccess25: #f4faf7; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.06:1 against background #ffffff */
+  --palettesSuccess50: #e6f4ed; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.13:1 against background #ffffff */
+  --palettesSuccess75: #d8eee3; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.21:1 against background #ffffff */
+  --palettesSuccess100: #c8e8d7; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.3:1 against background #ffffff */
+  --palettesSuccess125: #bfe4d1; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.38:1 against background #ffffff */
+  --palettesSuccess150: #b1dec7; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.48:1 against background #ffffff */
+  --palettesSuccess175: #a3d8bd; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.59:1 against background #ffffff */
+  --palettesSuccess200: #96d2b4; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.71:1 against background #ffffff */
+  --palettesSuccess225: #8acdac; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.84:1 against background #ffffff */
+  --palettesSuccess250: #80c8a5; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.96:1 against background #ffffff */
+  --palettesSuccess275: #73c19c; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.12:1 against background #ffffff */
+  --palettesSuccess300: #68bb95; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.3:1 against background #ffffff */
+  --palettesSuccess325: #5cb48d; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.49:1 against background #ffffff */
+  --palettesSuccess350: #53af87; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.68:1 against background #ffffff */
+  --palettesSuccess375: #48a87f; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.92:1 against background #ffffff */
+  --palettesSuccess400: #3fa279; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 3.15:1 against background #ffffff */
+  --palettesSuccess425: #369b72; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 3.45:1 against background #ffffff */
+  --palettesSuccess450: #2e946c; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 3.74:1 against background #ffffff */
+  --palettesSuccess475: #268d65; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 4.12:1 against background #ffffff */
+  --palettesSuccess500: #1f8660; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 4.48:1 against background #ffffff */
+  --palettesSuccess525: #1a805b; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 4.88:1 against background #ffffff */
+  --palettesSuccess550: #137854; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 5.41:1 against background #ffffff */
+  --palettesSuccess575: #0e724f; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 5.92:1 against background #ffffff */
+  --palettesSuccess600: #086b4a; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 6.48:1 against background #ffffff */
+  --palettesSuccess625: #046545; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 7.11:1 against background #ffffff */
+  --palettesSuccess650: #015e40; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 7.81:1 against background #ffffff */
+  --palettesSuccess675: #00573b; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 8.59:1 against background #ffffff */
+  --palettesSuccess700: #005236; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 9.29:1 against background #ffffff */
+  --palettesSuccess725: #004b32; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 10.21:1 against background #ffffff */
+  --palettesSuccess750: #00442d; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 11.2:1 against background #ffffff */
+  --palettesSuccess775: #003e28; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 12.08:1 against background #ffffff */
+  --palettesSuccess800: #003824; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 13.2:1 against background #ffffff */
+  --palettesSuccess825: #003220; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 14.16:1 against background #ffffff */
+  --palettesSuccess850: #002c1b; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 15.13:1 against background #ffffff */
+  --palettesSuccess875: #002718; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 16.1:1 against background #ffffff */
+  --palettesSuccess900: #002013; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 17.22:1 against background #ffffff */
+  --palettesSuccess925: #001b0f; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 17.93:1 against background #ffffff */
+  --palettesSuccess950: #00150b; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 18.88:1 against background #ffffff */
+  --palettesSuccess975: #000c05; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 19.91:1 against background #ffffff */
+  --palettesSuccess1000: #000000; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 20:1 against background #ffffff */
+  --palettesWarning0: #ffffff; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1:1 against background #ffffff */
+  --palettesWarning25: #fff6f1; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.06:1 against background #ffffff */
+  --palettesWarning50: #ffeee2; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.13:1 against background #ffffff */
+  --palettesWarning75: #ffe5d3; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.21:1 against background #ffffff */
+  --palettesWarning100: #ffdbc0; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.3:1 against background #ffffff */
+  --palettesWarning125: #ffd2b1; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.38:1 against background #ffffff */
+  --palettesWarning150: #ffc9a2; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.48:1 against background #ffffff */
+  --palettesWarning175: #ffc093; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.59:1 against background #ffffff */
+  --palettesWarning200: #ffb682; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.71:1 against background #ffffff */
+  --palettesWarning225: #ffac73; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.84:1 against background #ffffff */
+  --palettesWarning250: #ffa364; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.96:1 against background #ffffff */
+  --palettesWarning275: #fd9955; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.12:1 against background #ffffff */
+  --palettesWarning300: #f89048; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.3:1 against background #ffffff */
+  --palettesWarning325: #f3883a; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.49:1 against background #ffffff */
+  --palettesWarning350: #ee812f; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.68:1 against background #ffffff */
+  --palettesWarning375: #e77921; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.92:1 against background #ffffff */
+  --palettesWarning400: #e07316; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 3.15:1 against background #ffffff */
+  --palettesWarning425: #d86c04; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 3.45:1 against background #ffffff */
+  --palettesWarning450: #d06600; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 3.74:1 against background #ffffff */
+  --palettesWarning475: #c76000; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 4.12:1 against background #ffffff */
+  --palettesWarning500: #bf5a00; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 4.48:1 against background #ffffff */
+  --palettesWarning525: #b65500; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 4.88:1 against background #ffffff */
+  --palettesWarning550: #ac4f00; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 5.41:1 against background #ffffff */
+  --palettesWarning575: #a34a00; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 5.92:1 against background #ffffff */
+  --palettesWarning600: #9a4500; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 6.48:1 against background #ffffff */
+  --palettesWarning625: #924000; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 7.11:1 against background #ffffff */
+  --palettesWarning650: #893b00; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 7.81:1 against background #ffffff */
+  --palettesWarning675: #803600; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 8.59:1 against background #ffffff */
+  --palettesWarning700: #783200; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 9.29:1 against background #ffffff */
+  --palettesWarning725: #6f2d00; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 10.21:1 against background #ffffff */
+  --palettesWarning750: #652900; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 11.2:1 against background #ffffff */
+  --palettesWarning775: #5d2500; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 12.08:1 against background #ffffff */
+  --palettesWarning800: #542000; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 13.2:1 against background #ffffff */
+  --palettesWarning825: #4c1d00; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 14.16:1 against background #ffffff */
+  --palettesWarning850: #441900; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 15.13:1 against background #ffffff */
+  --palettesWarning875: #3c1500; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 16.1:1 against background #ffffff */
+  --palettesWarning900: #331000; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 17.22:1 against background #ffffff */
+  --palettesWarning925: #2c0d00; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 17.93:1 against background #ffffff */
+  --palettesWarning950: #230900; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 18.88:1 against background #ffffff */
+  --palettesWarning975: #160400; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 19.91:1 against background #ffffff */
+  --palettesWarning1000: #000000; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 20:1 against background #ffffff */
+  --palettesError0: #ffffff; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1:1 against background #ffffff */
+  --palettesError25: #fff5f5; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.06:1 against background #ffffff */
+  --palettesError50: #ffecea; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.13:1 against background #ffffff */
+  --palettesError75: #ffe3e0; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.21:1 against background #ffffff */
+  --palettesError100: #ffd9d6; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.3:1 against background #ffffff */
+  --palettesError125: #ffd1cd; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.38:1 against background #ffffff */
+  --palettesError150: #ffc6c2; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.48:1 against background #ffffff */
+  --palettesError175: #ffbcb8; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.59:1 against background #ffffff */
+  --palettesError200: #ffb2ae; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.71:1 against background #ffffff */
+  --palettesError225: #ffa8a4; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.84:1 against background #ffffff */
+  --palettesError250: #ff9f9b; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.96:1 against background #ffffff */
+  --palettesError275: #fd9591; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.12:1 against background #ffffff */
+  --palettesError300: #fa8b88; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.3:1 against background #ffffff */
+  --palettesError325: #f6827f; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.49:1 against background #ffffff */
+  --palettesError350: #f37977; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.68:1 against background #ffffff */
+  --palettesError375: #ee706f; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.92:1 against background #ffffff */
+  --palettesError400: #e96867; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 3.15:1 against background #ffffff */
+  --palettesError425: #e35f5f; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 3.45:1 against background #ffffff */
+  --palettesError450: #de5759; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 3.74:1 against background #ffffff */
+  --palettesError475: #d64f51; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 4.12:1 against background #ffffff */
+  --palettesError500: #cf484c; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 4.48:1 against background #ffffff */
+  --palettesError525: #c74246; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 4.88:1 against background #ffffff */
+  --palettesError550: #bd3b40; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 5.41:1 against background #ffffff */
+  --palettesError575: #b5353b; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 5.92:1 against background #ffffff */
+  --palettesError600: #ac3036; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 6.48:1 against background #ffffff */
+  --palettesError625: #a22b32; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 7.11:1 against background #ffffff */
+  --palettesError650: #99272d; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 7.81:1 against background #ffffff */
+  --palettesError675: #8f2229; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 8.59:1 against background #ffffff */
+  --palettesError700: #871f26; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 9.29:1 against background #ffffff */
+  --palettesError725: #7d1b22; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 10.21:1 against background #ffffff */
+  --palettesError750: #73171e; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 11.2:1 against background #ffffff */
+  --palettesError775: #6a141a; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 12.08:1 against background #ffffff */
+  --palettesError800: #601117; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 13.2:1 against background #ffffff */
+  --palettesError825: #570e13; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 14.16:1 against background #ffffff */
+  --palettesError850: #4f0b11; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 15.13:1 against background #ffffff */
+  --palettesError875: #46080d; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 16.1:1 against background #ffffff */
+  --palettesError900: #3b060a; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 17.22:1 against background #ffffff */
+  --palettesError925: #340508; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 17.93:1 against background #ffffff */
+  --palettesError950: #290305; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 18.88:1 against background #ffffff */
+  --palettesError975: #1a0202; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 19.91:1 against background #ffffff */
+  --palettesError1000: #000000; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 20:1 against background #ffffff */
+  --palettesInfo0: #ffffff; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1:1 against background #ffffff */
+  --palettesInfo25: #f5f8fd; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.06:1 against background #ffffff */
+  --palettesInfo50: #ecf1fb; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.13:1 against background #ffffff */
+  --palettesInfo75: #e0e9fa; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.21:1 against background #ffffff */
+  --palettesInfo100: #d6e2f9; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.3:1 against background #ffffff */
+  --palettesInfo125: #cddcf7; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.38:1 against background #ffffff */
+  --palettesInfo150: #c4d5f6; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.48:1 against background #ffffff */
+  --palettesInfo175: #b9cdf4; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.59:1 against background #ffffff */
+  --palettesInfo200: #b0c6f2; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.71:1 against background #ffffff */
+  --palettesInfo225: #a6c0f0; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.84:1 against background #ffffff */
+  --palettesInfo250: #9ebaef; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.96:1 against background #ffffff */
+  --palettesInfo275: #94b2ec; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.12:1 against background #ffffff */
+  --palettesInfo300: #8cabe9; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.3:1 against background #ffffff */
+  --palettesInfo325: #83a4e6; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.49:1 against background #ffffff */
+  --palettesInfo350: #7b9ee3; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.68:1 against background #ffffff */
+  --palettesInfo375: #7296e0; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.92:1 against background #ffffff */
+  --palettesInfo400: #6a90dc; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 3.15:1 against background #ffffff */
+  --palettesInfo425: #6289d8; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 3.45:1 against background #ffffff */
+  --palettesInfo450: #5b82d3; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 3.74:1 against background #ffffff */
+  --palettesInfo475: #527bce; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 4.12:1 against background #ffffff */
+  --palettesInfo500: #4c74c9; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 4.48:1 against background #ffffff */
+  --palettesInfo525: #466ec3; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 4.88:1 against background #ffffff */
+  --palettesInfo550: #3f67bc; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 5.41:1 against background #ffffff */
+  --palettesInfo575: #3960b5; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 5.92:1 against background #ffffff */
+  --palettesInfo600: #345aae; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 6.48:1 against background #ffffff */
+  --palettesInfo625: #2f54a6; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 7.11:1 against background #ffffff */
+  --palettesInfo650: #2a4e9d; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 7.81:1 against background #ffffff */
+  --palettesInfo675: #264894; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 8.59:1 against background #ffffff */
+  --palettesInfo700: #22438d; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 9.29:1 against background #ffffff */
+  --palettesInfo725: #1e3d83; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 10.21:1 against background #ffffff */
+  --palettesInfo750: #1a3779; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 11.2:1 against background #ffffff */
+  --palettesInfo775: #173270; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 12.08:1 against background #ffffff */
+  --palettesInfo800: #132c65; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 13.2:1 against background #ffffff */
+  --palettesInfo825: #10285c; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 14.16:1 against background #ffffff */
+  --palettesInfo850: #0d2354; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 15.13:1 against background #ffffff */
+  --palettesInfo875: #0a1e4b; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 16.1:1 against background #ffffff */
+  --palettesInfo900: #07183f; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 17.22:1 against background #ffffff */
+  --palettesInfo925: #061437; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 17.93:1 against background #ffffff */
+  --palettesInfo950: #040f2d; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 18.88:1 against background #ffffff */
+  --palettesInfo975: #02071d; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 19.91:1 against background #ffffff */
+  --palettesInfo1000: #000000; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 20:1 against background #ffffff */
+  --palettesNeutral0: #ffffff; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1:1 against background #ffffff */
+  --palettesNeutral25: #f7f7f7; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.06:1 against background #ffffff */
+  --palettesNeutral50: #f1f1f1; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.13:1 against background #ffffff */
+  --palettesNeutral75: #e9e9e9; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.21:1 against background #ffffff */
+  --palettesNeutral100: #e2e2e2; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.3:1 against background #ffffff */
+  --palettesNeutral125: #dbdbdb; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.38:1 against background #ffffff */
+  --palettesNeutral150: #d4d4d4; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.48:1 against background #ffffff */
+  --palettesNeutral175: #cdcdcd; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.59:1 against background #ffffff */
+  --palettesNeutral200: #c6c6c6; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.71:1 against background #ffffff */
+  --palettesNeutral225: #bfbfbf; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.84:1 against background #ffffff */
+  --palettesNeutral250: #b9b9b9; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 1.96:1 against background #ffffff */
+  --palettesNeutral275: #b2b2b2; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.12:1 against background #ffffff */
+  --palettesNeutral300: #ababab; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.3:1 against background #ffffff */
+  --palettesNeutral325: #a4a4a4; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.49:1 against background #ffffff */
+  --palettesNeutral350: #9e9e9e; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.68:1 against background #ffffff */
+  --palettesNeutral375: #979797; /** Do not use for UI elements or text. WCAG 2.x (relative luminance) contrast is 2.92:1 against background #ffffff */
+  --palettesNeutral400: #919191; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 3.15:1 against background #ffffff */
+  --palettesNeutral425: #8a8a8a; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 3.45:1 against background #ffffff */
+  --palettesNeutral450: #848484; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 3.74:1 against background #ffffff */
+  --palettesNeutral475: #7d7d7d; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 4.12:1 against background #ffffff */
+  --palettesNeutral500: #777777; /** Color can be used for UI elements or large text. WCAG 2.x (relative luminance) contrast is 4.48:1 against background #ffffff */
+  --palettesNeutral525: #717171; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 4.88:1 against background #ffffff */
+  --palettesNeutral550: #6a6a6a; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 5.41:1 against background #ffffff */
+  --palettesNeutral575: #646464; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 5.92:1 against background #ffffff */
+  --palettesNeutral600: #5e5e5e; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 6.48:1 against background #ffffff */
+  --palettesNeutral625: #585858; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 7.11:1 against background #ffffff */
+  --palettesNeutral650: #525252; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 7.81:1 against background #ffffff */
+  --palettesNeutral675: #4c4c4c; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 8.59:1 against background #ffffff */
+  --palettesNeutral700: #474747; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 9.29:1 against background #ffffff */
+  --palettesNeutral725: #414141; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 10.21:1 against background #ffffff */
+  --palettesNeutral750: #3b3b3b; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 11.2:1 against background #ffffff */
+  --palettesNeutral775: #363636; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 12.08:1 against background #ffffff */
+  --palettesNeutral800: #303030; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 13.2:1 against background #ffffff */
+  --palettesNeutral825: #2b2b2b; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 14.16:1 against background #ffffff */
+  --palettesNeutral850: #262626; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 15.13:1 against background #ffffff */
+  --palettesNeutral875: #212121; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 16.1:1 against background #ffffff */
+  --palettesNeutral900: #1b1b1b; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 17.22:1 against background #ffffff */
+  --palettesNeutral925: #171717; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 17.93:1 against background #ffffff */
+  --palettesNeutral950: #111111; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 18.88:1 against background #ffffff */
+  --palettesNeutral975: #090909; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 19.91:1 against background #ffffff */
+  --palettesNeutral1000: #000000; /** Color can be used for small text. WCAG 2.x (relative luminance) contrast is 20:1 against background #ffffff */
+  --spacing0: 0px;
+  --spacing1: 0.25rem; /** 4px @ 1dpr */
+  --spacing2: 0.5rem; /** 8px @ 1dpr */
+  --spacing3: 0.75rem; /** 12px @ 1dpr */
+  --spacing4: 1rem; /** 16px @ 1dpr */
+  --spacing5: 1.25rem; /** 20px @ 1dpr */
+  --spacing6: 1.5rem; /** 24px @ 1dpr */
+  --spacing7: 1.75rem; /** 28px @ 1dpr */
+  --spacing8: 2rem; /** 32px @ 1dpr */
+  --spacing9: 2.25rem; /** 36px @ 1dpr */
+  --spacing10: 2.5rem; /** 40px @ 1dpr */
+  --spacing11: 2.75rem; /** 44px @ 1dpr */
+  --spacing12: 3rem; /** 48px @ 1dpr */
+  --spacing14: 3.5rem; /** 56px @ 1dpr */
+  --spacing16: 4rem; /** 64px @ 1dpr */
+  --spacing20: 5rem; /** 80px @ 1dpr */
+  --spacing24: 6rem; /** 96px @ 1dpr */
+  --spacing28: 7rem; /** 112px @ 1dpr */
+  --spacing32: 8rem; /** 128px @ 1dpr */
+  --spacing36: 9rem; /** 144px @ 1dpr */
+  --spacing40: 10rem; /** 160px @ 1dpr */
+  --spacing44: 11rem; /** 176px @ 1dpr */
+  --spacing48: 12rem; /** 192px @ 1dpr */
+  --spacing52: 13rem; /** 208px @ 1dpr */
+  --spacing56: 14rem; /** 224px @ 1dpr */
+  --spacing60: 15rem; /** 240px @ 1dpr */
+  --spacing64: 16rem; /** 256px @ 1dpr */
+  --spacing72: 18rem; /** 288px @ 1dpr */
+  --spacing80: 20rem; /** 320px @ 1dpr */
+  --spacing96: 24rem; /** 384px @ 1dpr */
+  --spacing100: 28rem; /** 448px @ 1dpr */
+  --spacing104: 32rem; /** 512px @ 1dpr */
+  --spacing108: 36rem; /** 576px @ 1dpr */
+  --spacing114: 42rem; /** 672px @ 1dpr */
+  --spacing120: 48rem; /** 768px @ 1dpr */
+  --spacing128: 56rem; /** 896px @ 1dpr */
+  --spacing136: 64rem; /** 1024px @ 1dpr */
+  --spacing144: 72rem; /** 1152px @ 1dpr */
+  --spacing152: 80rem; /** 1280px @ 1dpr */
+  --spacingNeg3: -0.75rem; /** -12px @ 1dpr */
+  --spacingNeg15: -0.375rem; /** -6px @ 1dpr */
+  --spacingNeg1: -0.25rem; /** -4px @ 1dpr */
+  --spacingNeg075: -0.1875rem; /** -3px @ 1dpr */
+  --spacingNeg05: -0.125rem; /** -2px @ 1dpr */
+  --spacingNeg025: -0.0625rem; /** -1px @ 1dpr */
+  --spacing025: 0.0625rem; /** 1px @ 1dpr */
+  --spacing05: 0.125rem; /** 2px @ 1dpr */
+  --spacing075: 0.1875rem; /** 3px @ 1dpr */
+  --spacing15: 0.375rem; /** 6px @ 1dpr */
+  --spacing25: 0.625rem; /** 10px @ 1dpr */
+  --spacing35: 0.875rem; /** 14px @ 1dpr */
+  --spacingPx: 1px;
+  --opacityOpacity8: 0.08;
+  --opacityOpacity12: 0.12;
+  --opacityOpacity16: 0.16;
+  --opacityOpacity24: 0.24;
+}

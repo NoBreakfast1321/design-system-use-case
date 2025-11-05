@@ -1,0 +1,15 @@
+export const keyColorsBrandColor = "#2aa298";
+export const keyColorsAquaLime = "#5cffad";
+export const keyColorsSlateBlue = "#374a67";
+export const keyColorsPaleSilver = "#eff3f3";
+export const keyDimensionDppx1 = "1";
+export const keyDimensionDppx2 = "2";
+export const keyDimensionDppx3 = "3";
+export const keyDimensionDppx25 = "2.5";
+export const keyDimensionDppx24 = "2.4";
+export const keyDimensionDpr = "1";
+export const semanticColorsSuccess = "#339970";
+export const semanticColorsWarning = "#e07315";
+export const semanticColorsError = "#d24b4e";
+export const semanticColorsInfo = "#3c64b9";
+export const semanticColorsNeutral = "#000000";
