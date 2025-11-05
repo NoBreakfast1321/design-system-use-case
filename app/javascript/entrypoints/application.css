@@ -1,10 +1,7 @@
-/* Import design tokens
-@import "../../tokens/tailwind-config.css";
 @import "../../tokens/key-variables.css";
-@import "../../tokens/button.css";
-@import "../../tokens/label.css";
-@import "../../tokens/badge.css";
-@import "../../tokens/catalyst.css"; */
+@import "../../tokens/tailwind-config.css";
+@import "../../tokens/tailwind-utilities.css";
+@import "../../tokens/catalyst.css";
 
 @tailwind base;
 @tailwind components;

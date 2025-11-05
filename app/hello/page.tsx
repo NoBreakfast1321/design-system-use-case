@@ -1,5 +1,5 @@
-import { HelloWorld } from "../components/HelloWorld";
+import { Button } from "../components/Button";
 
 export default function HelloPage() {
-  return <HelloWorld />;
+  return <Button label="Button" />;
 }
